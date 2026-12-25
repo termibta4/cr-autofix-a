@@ -1,1 +1,1 @@
-def greet(name):    return f"Hello, {name}!"
+def greet(name, seen=[]): seen.append(name); return f"Hello, {name}!"
